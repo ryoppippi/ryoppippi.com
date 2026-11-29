@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T00:04:41Z",
+  "updatedAt": "2026-11-29T00:05:48Z",
   "projects": [
     {
       "repo": "ryoppippi/bad-apple",
@@ -8,7 +8,7 @@
     },
     {
       "repo": "ryoppippi/ccusage",
-      "stars": 19627,
+      "stars": 19640,
       "primaryLanguage": "Rust"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "repo": "ryoppippi/nix-secure-enclave-key",
-      "stars": 18,
+      "stars": 19,
       "primaryLanguage": "Nushell"
     },
     {
