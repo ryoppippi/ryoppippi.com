@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:06:06Z",
+  "updatedAt": "2026-12-02T00:06:08Z",
   "projects": [
     {
       "repo": "ryoppippi/bad-apple",
@@ -8,7 +8,7 @@
     },
     {
       "repo": "ryoppippi/ccusage",
-      "stars": 19680,
+      "stars": 19689,
       "primaryLanguage": "Rust"
     },
     {
