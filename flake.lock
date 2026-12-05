@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794181670,
-        "narHash": "sha256-/t4NImGVfrNcwwWtuJR78rF8S1NbFKQDpTSuejBUbdc=",
+        "lastModified": 1796402936,
+        "narHash": "sha256-cULUjDHneKYJfnG7frH0S/MxmMkSC1hMsPoKSfTEtnA=",
         "owner": "ryoppippi",
         "repo": "nix-vite-plus",
-        "rev": "daa2000a3fc1e90bffa922a52426623a35de10e6",
+        "rev": "143e6c61bc39e3113a45e75e1ef27507420c634c",
         "type": "github"
       },
       "original": {
