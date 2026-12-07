@@ -28,25 +28,19 @@
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
-		gap: 1rem;
-	}
-	.siteNavigationActions {
 		align-items: center;
+		gap: 0.5rem;
 	}
 
 	.siteCvLink {
 		position: relative;
-		display: block;
+		display: flex;
 		flex-shrink: 0;
+		align-items: center;
+		min-height: 2.75rem;
 		white-space: nowrap;
 	}
-	.siteCvLink {
-		width: 2.5rem;
-		padding: 0;
-	}
-	.siteCvLabel,
-	.siteToolLink,
-	.siteThemeControl {
+	.siteCvLabel {
 		display: flex;
 		align-items: center;
 	}
@@ -57,20 +51,22 @@
 	}
 	.siteTools {
 		display: flex;
-		width: 4.375rem;
-		justify-content: space-between;
-	}
-	.siteTools :global(button) {
-		display: flex;
 		align-items: center;
-		margin-block: auto;
+		gap: 0.25rem;
+	}
+	.siteToolLink,
+	.siteThemeControl,
+	.siteTools :global(button) {
+		display: grid;
+		place-items: center;
+		width: 2.75rem;
+		height: 2.75rem;
 		padding: 0;
 		border: 0;
 		background: transparent;
 		color: inherit;
-	}
-	.siteToolLink {
-		margin-block: auto;
+		font-size: 1.25rem;
+		-webkit-tap-highlight-color: transparent;
 	}
 	.visuallyHidden {
 		position: absolute;

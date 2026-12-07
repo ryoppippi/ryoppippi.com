@@ -70,6 +70,7 @@
 			grid-column: span 2;
 			flex-direction: row;
 			flex-wrap: wrap;
+			align-items: center;
 			justify-content: flex-end;
 			margin-left: auto;
 			margin-right: 0;
