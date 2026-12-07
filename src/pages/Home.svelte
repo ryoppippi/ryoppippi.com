@@ -107,7 +107,7 @@
 		grid-template-columns: repeat(3, minmax(0, 1fr));
 		place-content: center;
 		place-items: center;
-		gap: 0.75rem;
+		gap: 0.5rem;
 	}
 
 	@media (prefers-reduced-motion: no-preference) {
@@ -125,6 +125,7 @@
 	}
 
 	.homeSocialCard {
+		border-radius: 1rem;
 		opacity: 0.7;
 		transition:
 			opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1),
@@ -133,18 +134,35 @@
 			background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 	}
 
-	.homeSocialCard:hover {
-		z-index: 10;
+	.homeSocialCard a {
+		display: grid;
+		place-items: center;
+		width: 4.5rem;
+		height: 4.5rem;
+		border-radius: inherit;
+		-webkit-tap-highlight-color: transparent;
+	}
+
+	@media (hover: hover) {
+		.homeSocialCard:hover {
+			z-index: 10;
+			opacity: 1;
+			transform: scale(1.1);
+			background-color: #8881;
+			box-shadow:
+				0 20px 25px -5px rgb(0 0 0 / 10%),
+				0 8px 10px -6px rgb(0 0 0 / 10%);
+		}
+	}
+
+	.homeSocialCard:active,
+	.homeSocialCard:has(a:focus-visible) {
 		opacity: 1;
-		transform: scale(1.1);
 		background-color: #8881;
-		box-shadow:
-			0 20px 25px -5px rgb(0 0 0 / 10%),
-			0 8px 10px -6px rgb(0 0 0 / 10%);
 	}
 
 	.homeSocialIcon {
-		font-size: 4.5vh;
+		font-size: 2.5rem;
 	}
 
 	:global(html.dark) .homeRole {
