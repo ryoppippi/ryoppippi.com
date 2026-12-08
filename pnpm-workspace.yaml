@@ -6,7 +6,7 @@ catalog:
   '@fontsource/inter': ^5.3.0
   '@fontsource/jetbrains-mono': ^5.3.0
   '@fontsource/roboto-condensed': ^5.3.0
-  '@iconify/json': ^2.2.565
+  '@iconify/json': ^2.2.566
   '@ox-content/islands': 3.10.2
   '@ox-content/napi': 3.10.2
   '@ox-content/theme-color-kanagawa': 3.10.2
@@ -24,10 +24,10 @@ catalog:
   d3-shape: ^3.2.1
   fs-extra: ^11.4.1
   fs-fixture: ^2.16.2
-  msw: ^3.0.8
+  msw: ^3.0.9
   only-allow: ^1.2.2
   open-editor: ^6.0.0
-  svelte: 5.59.2
+  svelte: 5.60.2
   svelte-check: 4.7.9
   typescript: ^6.0.3
   tinyglobby: ^0.2.17
