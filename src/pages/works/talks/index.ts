@@ -1,16 +1,15 @@
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
 import { loadTalks, type Talk } from './data.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Talks from './Talks.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Talks endpoint shared by dev and SSG. */
-export const routes = (() => [
-	{
-		path: '/works/talks/',
-		render: async ({ assets }) => createTalksPageFile(await loadTalks(), assets),
-	},
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { assets } = await resolvePageContext(context);
+	return createTalksPageFile(await loadTalks(), assets);
+};
 
 /**
  * Renders the talks page.

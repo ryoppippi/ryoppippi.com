@@ -7,11 +7,11 @@ catalog:
   '@fontsource/jetbrains-mono': ^5.3.0
   '@fontsource/roboto-condensed': ^5.3.0
   '@iconify/json': ^2.2.566
-  '@ox-content/islands': 3.10.2
-  '@ox-content/napi': 3.10.2
-  '@ox-content/theme-color-kanagawa': 3.10.2
-  '@ox-content/vite-plugin': 3.10.2
-  '@ox-content/vite-plugin-svelte': 3.10.2
+  '@ox-content/islands': 3.15.0
+  '@ox-content/napi': 3.15.0
+  '@ox-content/theme-color-kanagawa': 3.15.0
+  '@ox-content/vite-plugin': 3.15.0
+  '@ox-content/vite-plugin-svelte': 3.15.0
   '@rsvelte/vite-plugin-svelte': 0.5.4
   '@tanstack/charts': 1.5.0
   '@types/d3-scale': ^4.0.9

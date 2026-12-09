@@ -1,12 +1,14 @@
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Error from './Error.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Prerendered error document. */
-export const routes = (() => [
-	{ path: '/404.html', render: ({ assets }) => createErrorPageFile(assets) },
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { assets } = await resolvePageContext(context);
+	return createErrorPageFile(assets);
+};
 
 /**
  * Renders the non-indexable error page.

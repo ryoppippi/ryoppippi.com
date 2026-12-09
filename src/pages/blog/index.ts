@@ -1,26 +1,23 @@
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import type { PostListItem } from '@/lib/post-list.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import BlogList from './BlogList.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 import { loadExternalPosts, postListItems } from './external.ts';
 
 /** Blog index; feeds are emitted by Ox Content in development and production. */
-export const routes = (() => [
-	{
-		path: '/blog/',
-		render: async ({ root, assets, loadBlogPostMetadata }) => {
-			const [posts, externalPosts] = await Promise.all([
-				loadBlogPostMetadata(),
-				loadExternalPosts(root),
-			]);
-			return createBlogListPageFile(
-				[...externalPosts, ...postListItems(posts, { includeDrafts: true })],
-				assets,
-			);
-		},
-	},
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { root, assets, loadBlogPostMetadata } = await resolvePageContext(context);
+	const [posts, externalPosts] = await Promise.all([
+		loadBlogPostMetadata(),
+		loadExternalPosts(root),
+	]);
+	return createBlogListPageFile(
+		[...externalPosts, ...postListItems(posts, { includeDrafts: true })],
+		assets,
+	);
+};
 
 /**
  * Renders the blog index page.

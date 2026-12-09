@@ -1,16 +1,15 @@
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
 import { loadOssProjects, type OssProject } from './data.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Oss from './Oss.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** OSS endpoint shared by dev and SSG. */
-export const routes = (() => [
-	{
-		path: '/works/oss/',
-		render: async ({ root, assets }) => createOssPageFile(await loadOssProjects(root), assets),
-	},
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { root, assets } = await resolvePageContext(context);
+	return createOssPageFile(await loadOssProjects(root), assets);
+};
 
 /**
  * Renders the open-source projects page.

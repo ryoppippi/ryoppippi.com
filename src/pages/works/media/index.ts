@@ -1,17 +1,15 @@
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import type { PostListItem } from '@/lib/post-list.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Media from './Media.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Media index; feeds are emitted by Ox Content in development and production. */
-export const routes = (() => [
-	{
-		path: '/works/media/',
-		render: async ({ assets, loadExternalMedia }) =>
-			createMediaPageFile(await loadExternalMedia(), assets),
-	},
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { assets, loadExternalMedia } = await resolvePageContext(context);
+	return createMediaPageFile(await loadExternalMedia(), assets);
+};
 
 /**
  * Renders the podcasts and videos page.

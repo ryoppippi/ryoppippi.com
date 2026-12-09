@@ -1,17 +1,15 @@
 import type { ShowcaseProject } from '@/pages/works/showcase/data.ts';
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Showcase from './Showcase.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Showcase endpoint shared by dev and SSG. */
-export const routes = (() => [
-	{
-		path: '/works/showcase/',
-		render: async ({ assets, loadShowcase }) =>
-			createShowcasePageFile(await loadShowcase(), assets),
-	},
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { assets, loadShowcase } = await resolvePageContext(context);
+	return createShowcasePageFile(await loadShowcase(), assets);
+};
 
 /**
  * Renders the project showcase page.

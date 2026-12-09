@@ -202,20 +202,20 @@ catalogs:
       specifier: ^2.2.566
       version: 2.2.566
     '@ox-content/islands':
-      specifier: 3.10.2
-      version: 3.10.2
+      specifier: 3.15.0
+      version: 3.15.0
     '@ox-content/napi':
-      specifier: 3.10.2
-      version: 3.10.2
+      specifier: 3.15.0
+      version: 3.15.0
     '@ox-content/theme-color-kanagawa':
-      specifier: 3.10.2
-      version: 3.10.2
+      specifier: 3.15.0
+      version: 3.15.0
     '@ox-content/vite-plugin':
-      specifier: 3.10.2
-      version: 3.10.2
+      specifier: 3.15.0
+      version: 3.15.0
     '@ox-content/vite-plugin-svelte':
-      specifier: 3.10.2
-      version: 3.10.2
+      specifier: 3.15.0
+      version: 3.15.0
     '@rsvelte/vite-plugin-svelte':
       specifier: 0.5.4
       version: 0.5.4
@@ -313,19 +313,19 @@ importers:
         version: 2.2.566
       '@ox-content/islands':
         specifier: 'catalog:'
-        version: 3.10.2
+        version: 3.15.0
       '@ox-content/napi':
         specifier: 'catalog:'
-        version: 3.10.2
+        version: 3.15.0
       '@ox-content/theme-color-kanagawa':
         specifier: 'catalog:'
-        version: 3.10.2(@ox-content/vite-plugin@3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2))
+        version: 3.15.0(@ox-content/vite-plugin@3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2))
       '@ox-content/vite-plugin':
         specifier: 'catalog:'
-        version: 3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
+        version: 3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
       '@ox-content/vite-plugin-svelte':
         specifier: 'catalog:'
-        version: 3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
+        version: 3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
       '@rsvelte/vite-plugin-svelte':
         specifier: 'catalog:'
         version: 0.5.4(@sveltejs/vite-plugin-svelte@6.2.4(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2)
@@ -979,67 +979,67 @@ packages:
   '@open-draft/until@3.0.1':
     resolution: {integrity: sha512-s7/9ELP4aP9YZtW7RJaa0Xf3RISaRH9+EFN18FtykJYRHGNrl8f9ymvoNXzjhrjmftFvkQudtuDU9RYhk0xs3A==}
 
-  '@ox-content/binding-darwin-arm64@3.10.2':
-    resolution: {integrity: sha512-9pp0GDIS9nxNi4njCPPZmn5Qcx8XIrjIK1FmfICeQ9yXM1Ls7FVNQ2jWGEcK7QsvZSnt007eySnZQxFeUXJxeA==}
+  '@ox-content/binding-darwin-arm64@3.15.0':
+    resolution: {integrity: sha512-bthnx0lUjFdMnkOx42Cv6oKWfifho/1OXliQtqUXYIQExFqYb6JlyfOHekS98KaxfYNllfP57TlfBB65uVYETQ==}
     cpu: [arm64]
     os: [darwin]
 
-  '@ox-content/binding-darwin-x64@3.10.2':
-    resolution: {integrity: sha512-LXc+8WIe2o0YjyVu4wp9+4wrjR8+zhFgrsB8TXNWJkyMm0CqSiS5KW1tSzoNNR627EypFAD/CjbUj1bqXaxXWA==}
+  '@ox-content/binding-darwin-x64@3.15.0':
+    resolution: {integrity: sha512-te4FZADCXNlUTB788EMQ9v9+6z+Pt+AiZ/1IL0/e9xjp35fF4IrmqH9oJY5WKWsaeWbs2izF5JDpE1dmRbFcXA==}
     cpu: [x64]
     os: [darwin]
 
-  '@ox-content/binding-linux-arm64-gnu@3.10.2':
-    resolution: {integrity: sha512-DHAkbpEMIeKrP+ENY1wN13pavVJfDQ4B5zt6jEyqK1UhYtsufAhAO+QZI50/BM4lvmHehz74boPQduWwbZy50A==}
+  '@ox-content/binding-linux-arm64-gnu@3.15.0':
+    resolution: {integrity: sha512-tfC8WG5Z81MGNtObwoyN+AuEaVrhHIN7rgDzKelQVLkQbhxdjk2C9lRxxVj2+XjoOe0hgs674D6s5piChmSD2g==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@ox-content/binding-linux-arm64-musl@3.10.2':
-    resolution: {integrity: sha512-PXp2PJKaLal0NzWaAFp9pNKUpy9FX35gJuHMu979cA/8VZ9lAgGIcThcloX39tciEDSVza5LY9fGetaMawv4dQ==}
+  '@ox-content/binding-linux-arm64-musl@3.15.0':
+    resolution: {integrity: sha512-5MIBcsMKQGtaI7lJykHy9UBNTVjBqjqzg59GkAKbbFT/VLEQLNSkumXqOODHlji5w99dpbpuB2dRWRDiEMDMoA==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@ox-content/binding-linux-x64-gnu@3.10.2':
-    resolution: {integrity: sha512-I17Ef7nzp8020FS8pHjUxdXjC1gckreI3qGGruV7VBHoMJa4FU8smFR3CEFcNj6vVpSHqJ0BnN2qnJEh6KIydA==}
+  '@ox-content/binding-linux-x64-gnu@3.15.0':
+    resolution: {integrity: sha512-n+Xgj35xlVvPaT25tWnFXDuuXMZ/UVDV4VH48MiIRDG3R+TApTUidtDqFRyERiin/Vb72N03bYxPEZ8+wXh1oA==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@ox-content/binding-linux-x64-musl@3.10.2':
-    resolution: {integrity: sha512-ehHIwfajGSZqXQ/A1J4p32bBSfCTMcBfwFqtyR1WsKouUdLVW93Y2j/uJY/IW9kHqbjOikmxkNopVLcVmy4bBg==}
+  '@ox-content/binding-linux-x64-musl@3.15.0':
+    resolution: {integrity: sha512-0ZyrJE9BYympLFHMvQjX+bng6W54G7B0+TC5QS6gLgevgf5NUGXrqBkqibOw2ydnIV9ZmsvtlHwTWwUUcqCkAw==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@ox-content/binding-win32-x64-msvc@3.10.2':
-    resolution: {integrity: sha512-ODfeEOHiUgQeNRiMl4UXYwXQEf11JWWfeVulkkGaBrvTdj3WHanp4WPswls8nxdmfIRHtQOa+mLIDX0t//aqsA==}
+  '@ox-content/binding-win32-x64-msvc@3.15.0':
+    resolution: {integrity: sha512-2rJzQwQjoNcr/XJr7KCsFUNsMWhAAwwHSz5YJfjWU9otOGJp/92FFfj1yHTOIKFiQtUb7UVlSUHl7VdrscRIVA==}
     cpu: [x64]
     os: [win32]
 
-  '@ox-content/islands@3.10.2':
-    resolution: {integrity: sha512-LRxwR+ev8BUzJdixaJh3qGow4JROwUoi0wlQ9zNa0GJKo08yD4dU0hlUmuEz2ieHLBDkNWYjOUo3jjxj0oyd7g==}
+  '@ox-content/islands@3.15.0':
+    resolution: {integrity: sha512-hjP6weou8SR4yjGrX0nPvh48A+Gkc76dBwTVfFwfTDApTy6mbLU094lb8Y9BApl8fqRaMhaBadu0iqE6xBzcYQ==}
 
-  '@ox-content/napi@3.10.2':
-    resolution: {integrity: sha512-RmnwnYLP6lScj+VYGv/899jIifrc4wOvNxm6CsCGY/WE2+U4x/gB4AWcqA0ZQHho9ko6SkmYOXJ4BwLlFF6WkA==}
+  '@ox-content/napi@3.15.0':
+    resolution: {integrity: sha512-gnIs6ZuJX4fo0R80LtAeZTIhKnCXFQGU2+CCTk3RAWz5Gxq9xsGHkjbFCO/0ugGXuq1zyVD1Z7eS/RNa4jYQkQ==}
 
-  '@ox-content/theme-color-kanagawa@3.10.2':
-    resolution: {integrity: sha512-RG284Uy16xyZrQiBhacKqLpp7TL8xQ9pZKNE3/dnDDro7s+ajRp3Ib7ueVoMBQSQt7GtUezgOTDb8+6g3Yl44Q==}
+  '@ox-content/theme-color-kanagawa@3.15.0':
+    resolution: {integrity: sha512-DtjAhmpI6Iofsealciuc/HxF+VLtErb9PE0mLgD0FGWHeO0Pe7LuFUR+VWIAgHGTrtHp5QsRWERqyKP3O1pEXA==}
     peerDependencies:
       '@ox-content/vite-plugin': '>=3.0.0-alpha.1'
     peerDependenciesMeta:
       '@ox-content/vite-plugin':
         optional: true
 
-  '@ox-content/vite-plugin-svelte@3.10.2':
-    resolution: {integrity: sha512-ZmkEQ45jFPBEWiTZABxdSyCYxR1prlchHf67V7gOE6YoYR1ZB9ng5vqZjBj5+HUP+jGAct2+agQ/OYqtmFq8Fg==}
+  '@ox-content/vite-plugin-svelte@3.15.0':
+    resolution: {integrity: sha512-VwlXV1JljYQmIK/7QiLByWCRIyTlf0rvOaCxZT6HDdFMqH/DbLOdR/rQ5YbbdV9RGlTwbaVufp0e2rRExS3D5Q==}
     peerDependencies:
       svelte: ^5.58.0
       vite: ^0.2.8 || ^8.0.0
 
-  '@ox-content/vite-plugin@3.10.2':
-    resolution: {integrity: sha512-B0tg6t94523/lK+sdWOii+K6mCiiaW1SycUxuknpMtx+YitGHxYv6CZSe6AEKQgW/uXespaKyLNqeUTXICGnTw==}
+  '@ox-content/vite-plugin@3.15.0':
+    resolution: {integrity: sha512-eH8V1pxi1FnhzlgGlRBlM3XFDFk6JKyAirbAvyS9nJK2SYiLPnVHgJr3AzRxd7dgC5aEUyOD6gxtGW8zZWpfVQ==}
     hasBin: true
     peerDependencies:
       '@solidjs/compiler': ^2.0.0-rc.9
@@ -4537,47 +4537,47 @@ snapshots:
 
   '@open-draft/until@3.0.1': {}
 
-  '@ox-content/binding-darwin-arm64@3.10.2':
+  '@ox-content/binding-darwin-arm64@3.15.0':
     optional: true
 
-  '@ox-content/binding-darwin-x64@3.10.2':
+  '@ox-content/binding-darwin-x64@3.15.0':
     optional: true
 
-  '@ox-content/binding-linux-arm64-gnu@3.10.2':
+  '@ox-content/binding-linux-arm64-gnu@3.15.0':
     optional: true
 
-  '@ox-content/binding-linux-arm64-musl@3.10.2':
+  '@ox-content/binding-linux-arm64-musl@3.15.0':
     optional: true
 
-  '@ox-content/binding-linux-x64-gnu@3.10.2':
+  '@ox-content/binding-linux-x64-gnu@3.15.0':
     optional: true
 
-  '@ox-content/binding-linux-x64-musl@3.10.2':
+  '@ox-content/binding-linux-x64-musl@3.15.0':
     optional: true
 
-  '@ox-content/binding-win32-x64-msvc@3.10.2':
+  '@ox-content/binding-win32-x64-msvc@3.15.0':
     optional: true
 
-  '@ox-content/islands@3.10.2': {}
+  '@ox-content/islands@3.15.0': {}
 
-  '@ox-content/napi@3.10.2':
+  '@ox-content/napi@3.15.0':
     optionalDependencies:
-      '@ox-content/binding-darwin-arm64': 3.10.2
-      '@ox-content/binding-darwin-x64': 3.10.2
-      '@ox-content/binding-linux-arm64-gnu': 3.10.2
-      '@ox-content/binding-linux-arm64-musl': 3.10.2
-      '@ox-content/binding-linux-x64-gnu': 3.10.2
-      '@ox-content/binding-linux-x64-musl': 3.10.2
-      '@ox-content/binding-win32-x64-msvc': 3.10.2
+      '@ox-content/binding-darwin-arm64': 3.15.0
+      '@ox-content/binding-darwin-x64': 3.15.0
+      '@ox-content/binding-linux-arm64-gnu': 3.15.0
+      '@ox-content/binding-linux-arm64-musl': 3.15.0
+      '@ox-content/binding-linux-x64-gnu': 3.15.0
+      '@ox-content/binding-linux-x64-musl': 3.15.0
+      '@ox-content/binding-win32-x64-msvc': 3.15.0
 
-  '@ox-content/theme-color-kanagawa@3.10.2(@ox-content/vite-plugin@3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2))':
+  '@ox-content/theme-color-kanagawa@3.15.0(@ox-content/vite-plugin@3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2))':
     optionalDependencies:
-      '@ox-content/vite-plugin': 3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
+      '@ox-content/vite-plugin': 3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
 
-  '@ox-content/vite-plugin-svelte@3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)':
+  '@ox-content/vite-plugin-svelte@3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)':
     dependencies:
-      '@ox-content/islands': 3.10.2
-      '@ox-content/vite-plugin': 3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
+      '@ox-content/islands': 3.15.0
+      '@ox-content/vite-plugin': 3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)
       svelte: 5.60.2
       vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1)'
     transitivePeerDependencies:
@@ -4597,13 +4597,13 @@ snapshots:
       - vue
       - yauzl
 
-  '@ox-content/vite-plugin@3.10.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)':
+  '@ox-content/vite-plugin@3.15.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(terser@5.51.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)(yaml@2.9.1))(budoux@0.10.5)(svelte@5.60.2)':
     dependencies:
       '@cspell/dict-de-de': 4.1.4
       '@cspell/dict-en_us': 4.4.43
       '@cspell/dict-fr-fr': 2.3.2
       '@cspell/dict-pl_pl': 3.0.8
-      '@ox-content/napi': 3.10.2
+      '@ox-content/napi': 3.15.0
       '@pierre/highlights': 0.5.1
       '@resvg/resvg-js': 2.6.2
       '@standard-schema/spec': 1.1.0
