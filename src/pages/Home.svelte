@@ -198,6 +198,23 @@
 			width: 16rem;
 			height: 16rem;
 		}
+
+		.homeSocials {
+			gap: 0.75rem;
+		}
+
+		.homeSocialCard {
+			border-radius: 0;
+		}
+
+		.homeSocialCard a {
+			width: auto;
+			height: auto;
+		}
+
+		.homeSocialIcon {
+			font-size: 4.5vh;
+		}
 	}
 
 	@keyframes home-role-pulse {

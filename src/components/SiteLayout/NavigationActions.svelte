@@ -68,6 +68,32 @@
 		font-size: 1.25rem;
 		-webkit-tap-highlight-color: transparent;
 	}
+	@media (min-width: 48rem) {
+		.siteNavigationActions {
+			gap: 1rem;
+		}
+		.siteCvLink {
+			display: block;
+			width: 2.5rem;
+			min-height: 0;
+			padding: 0;
+		}
+		.siteTools {
+			width: 4.375rem;
+			justify-content: space-between;
+			gap: 0;
+		}
+		.siteToolLink,
+		.siteThemeControl,
+		.siteTools :global(button) {
+			display: flex;
+			align-items: center;
+			width: auto;
+			height: auto;
+			margin-block: auto;
+			font-size: inherit;
+		}
+	}
 	.visuallyHidden {
 		position: absolute;
 		width: 1px;
