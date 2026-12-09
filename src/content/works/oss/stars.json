@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:04:40Z",
+  "updatedAt": "2026-12-09T00:04:42Z",
   "projects": [
     {
       "repo": "ryoppippi/bad-apple",
@@ -8,17 +8,17 @@
     },
     {
       "repo": "ryoppippi/ccusage",
-      "stars": 19775,
+      "stars": 19789,
       "primaryLanguage": "Rust"
     },
     {
       "repo": "ryoppippi/curxy",
-      "stars": 416,
+      "stars": 415,
       "primaryLanguage": "TypeScript"
     },
     {
       "repo": "ryoppippi/dotfiles",
-      "stars": 273,
+      "stars": 275,
       "primaryLanguage": "Nix"
     },
     {
