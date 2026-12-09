@@ -1,12 +1,14 @@
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Sponsors from './Sponsors.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Sponsors endpoint shared by dev and SSG. */
-export const routes = (() => [
-	{ path: '/sponsors/', render: ({ assets }) => createSponsorsPageFile(assets) },
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { assets } = await resolvePageContext(context);
+	return createSponsorsPageFile(assets);
+};
 
 /**
  * Renders the sponsors page.

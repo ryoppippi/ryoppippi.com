@@ -1,17 +1,15 @@
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Publications from './Publications.svelte';
 import { loadPublications } from './data.ts';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Publications endpoint shared by dev and SSG. */
-export const routes = (() => [
-	{
-		path: '/works/publications/',
-		render: async ({ root, assets }) =>
-			createPublicationsPageFile(await loadPublications(root), assets),
-	},
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { root, assets } = await resolvePageContext(context);
+	return createPublicationsPageFile(await loadPublications(root), assets);
+};
 
 type Publication = { title: string; link: string; authors: string; publisher: string };
 

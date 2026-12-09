@@ -3,37 +3,24 @@ import { formatDate } from '@/lib/date.ts';
 import type { SiteAssets } from '@/components/SiteLayout/assets.ts';
 import { SITE_ORIGIN } from '@/config/site.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
-import type { OxContentCustomHostRenderResult } from '@ox-content/vite-plugin/custom-host';
+import type {
+	OxContentCustomHostRenderResult,
+	OxContentFilePageRender,
+} from '@ox-content/vite-plugin/custom-host';
 import { SITE_OWNER } from '@/config/site-owner.ts';
 import * as ufo from 'ufo';
 import path from 'node:path';
 import Article from './Article.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { getBlogStaticPaths, resolvePageContext } from '@/utils/ssg/context.ts';
 
-/** Article endpoints follow the existing content catalogue, without a second routes tree. */
-export const routes = (({ posts }) =>
-	posts.flatMap(({ filename }) => [
-		{
-			path: `/blog/${encodeURIComponent(filename)}/`,
-			render: async ({ assets, loadBlogPost }) => {
-				const post = await loadBlogPost(filename);
-				return post == null ? undefined : createArticlePageFiles(post, assets)[0];
-			},
-		},
-		{
-			path: `/blog/${encodeURIComponent(filename)}.md`,
-			render: async ({ loadBlogPostSource }) => {
-				const source = await loadBlogPostSource(filename);
-				return source == null
-					? undefined
-					: {
-							outputPath: `blog/${filename}.md`,
-							body: source,
-							contentType: 'text/markdown; charset=utf-8',
-						};
-			},
-		},
-	])) satisfies PageRoutes;
+/** Article HTML endpoints derived from the blog collection. */
+export const getStaticPaths = getBlogStaticPaths;
+
+export const render: OxContentFilePageRender<{ slug: string }> = async (context, { params }) => {
+	const { assets, loadBlogPost } = await resolvePageContext(context);
+	const post = await loadBlogPost(params.slug);
+	return post == null ? undefined : createArticlePageFiles(post, assets)[0];
+};
 
 type ArticleSeoMetadata = ArticleMetadata & { description: string };
 

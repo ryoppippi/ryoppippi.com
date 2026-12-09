@@ -1,9 +1,5 @@
 import { kanagawaDragon } from '@ox-content/theme-color-kanagawa';
-import { oxContent } from '@ox-content/vite-plugin';
-import {
-	createOxContentCustomHostPlugin,
-	type OxContentCustomHostOptions,
-} from '@ox-content/vite-plugin/custom-host';
+import { oxContentCustomHost } from '@ox-content/vite-plugin';
 import { createHtmlHostIslandRegistry } from '@ox-content/vite-plugin/html-host';
 import { svelte } from '@rsvelte/vite-plugin-svelte';
 import { configDefaults } from 'vitest/config';
@@ -11,41 +7,7 @@ import { defineConfig, type PluginOption } from 'vite-plus';
 import { OX_CONTENT_BUILD_OPTIONS, SYNTAX_THEME_HREF } from './src/config/ox-content.ts';
 import { planSiteContentAssets } from './src/utils/ssg/content-assets.ts';
 
-export default defineConfig(({ command, mode }) => {
-	const hostOptions = {
-		dev: {
-			enabled: mode !== 'test',
-			feedOutputs: true,
-			routeDependencies: [
-				{ path: 'src/content', kind: 'directory' },
-				{ path: 'src/pages', kind: 'directory' },
-				{ path: 'src/utils/ssg', kind: 'directory' },
-			],
-		},
-		collectionAssets: {
-			manifest: ({ root, mode }) =>
-				planSiteContentAssets(root, mode === 'serve' ? 'serve' : 'build'),
-			watch: [
-				{ path: 'src/content/blog', kind: 'directory' },
-				{ path: 'src/content/works/showcase', kind: 'directory' },
-			],
-			ownedPrefixes: ['/assets/content', '/works/showcase/assets'],
-		},
-		themeTokens: {
-			theme: kanagawaDragon,
-			include: (name) => name.startsWith('syntax-'),
-			href: SYNTAX_THEME_HREF,
-		},
-		build: { transformHtml: false },
-		ssrStylesheets: {
-			modules: ['src/pages/**/*.svelte', 'src/components/SiteLayout/index.svelte'],
-		},
-		oxContent: {
-			...OX_CONTENT_BUILD_OPTIONS,
-			siteMaps: { robots: false, llms: false },
-			resources: false,
-		},
-	} satisfies Omit<OxContentCustomHostOptions, 'host'>;
+export default defineConfig(({ mode }) => {
 	return {
 		appType: 'mpa',
 		envPrefix: ['PUBLIC_', 'VITE_'],
@@ -69,14 +31,41 @@ export default defineConfig(({ command, mode }) => {
 						command === 'serve' || frontmatter.isPublished === true,
 				},
 			}).plugin,
-			...oxContent({
-				...OX_CONTENT_BUILD_OPTIONS,
-				icons: mode === 'test' ? false : OX_CONTENT_BUILD_OPTIONS.icons,
-				ssg: mode === 'test' ? false : { ...OX_CONTENT_BUILD_OPTIONS.ssg, enabled: false },
-			}),
-			createOxContentCustomHostPlugin({
-				...hostOptions,
-				host: command === 'serve' ? '/src/utils/ssg/dev.ts' : '/src/utils/ssg/build.ts',
+			...oxContentCustomHost({
+				pages: { dir: 'src/pages', entries: 'index' },
+				host: '/src/utils/ssg/host.ts',
+				dev: {
+					enabled: mode !== 'test',
+					feedOutputs: true,
+					routeDependencies: [
+						{ path: 'src/content', kind: 'directory' },
+						{ path: 'src/utils/ssg', kind: 'directory' },
+					],
+				},
+				collectionAssets: {
+					manifest: ({ root, mode }) =>
+						planSiteContentAssets(root, mode === 'serve' ? 'serve' : 'build'),
+					watch: [
+						{ path: 'src/content/blog', kind: 'directory' },
+						{ path: 'src/content/works/showcase', kind: 'directory' },
+					],
+					ownedPrefixes: ['/assets/content', '/works/showcase/assets'],
+				},
+				themeTokens: {
+					theme: kanagawaDragon,
+					include: (name) => name.startsWith('syntax-'),
+					href: SYNTAX_THEME_HREF,
+				},
+				build: { transformHtml: false },
+				ssrStylesheets: {
+					modules: ['src/pages/**/*.svelte', 'src/components/SiteLayout/index.svelte'],
+				},
+				oxContent: {
+					...OX_CONTENT_BUILD_OPTIONS,
+					icons: mode === 'test' ? false : OX_CONTENT_BUILD_OPTIONS.icons,
+					siteMaps: { robots: false, llms: false },
+					resources: false,
+				},
 			}),
 		] satisfies PluginOption[],
 		build: {

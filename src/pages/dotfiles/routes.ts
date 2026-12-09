@@ -1,13 +1,5 @@
 import type { OxContentCustomHostRenderResult } from '@ox-content/vite-plugin/custom-host';
 import { extractInstallCommands, extractSection } from './data.ts';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
-
-/** Installation endpoints derived once from the README for both hosts. */
-export const routes = (({ dotfiles }) =>
-	createDotfilesPageFiles(dotfiles).map((file) => ({
-		path: `/${file.outputPath}`,
-		render: () => file,
-	}))) satisfies PageRoutes;
 
 /**
  * Creates the dotfiles README and installation-command endpoints.

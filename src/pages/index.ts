@@ -3,13 +3,15 @@ import { SITE_NAME, SITE_ORIGIN, SITE_SOCIAL_IMAGE_URL } from '@/config/site.ts'
 import { definePage } from '@/components/SiteLayout/page.ts';
 import { SITE_OWNER } from '@/config/site-owner.ts';
 import * as ufo from 'ufo';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import Home from './Home.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Home endpoint shared by dev and SSG. */
-export const routes = (() => [
-	{ path: '/', render: ({ assets }) => createHomePageFile(assets) },
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { assets } = await resolvePageContext(context);
+	return createHomePageFile(assets);
+};
 
 const SITE_OWNER_SOURCE_PATH = 'src/config/site-owner.ts';
 const HOME_DESCRIPTION = `Portfolio and technical blog of ${SITE_OWNER.name} (${SITE_OWNER.japaneseName}), known as ${SITE_OWNER.handle} (pronounced ${SITE_OWNER.handleReading}), featuring open-source projects, talks, publications, and software engineering articles.`;

@@ -1,9 +1,10 @@
 # Page ownership
 
-Directories describe public URL paths: the root page lives here, `404.html/`
-produces `/404.html`, and `blog/[slug]/` produces content-derived article URLs
-and their Markdown companions. Brackets document a dynamic segment; route
-modules still enumerate outputs from the content catalogue, not directory names.
+Directories are routed by Ox Content's file-based page router (`entries: 'index'`):
+the root page lives here, `404.html/` produces `/404.html`, `blog/[slug]/` produces
+article HTML pages via `getStaticPaths`, and `blog/[slug].md/` produces their Markdown
+companions. Multi-file programmatic endpoints (`dotfiles/routes.ts`) are mounted by
+`src/utils/ssg/host.ts`.
 
 Keep each endpoint's `index.ts`, named page component, styles and data loaders
 together. Page components are Svelte files with scoped `<style>` blocks, such as

@@ -3,13 +3,15 @@ import { SITE_ORIGIN } from '@/config/site.ts';
 import { definePage } from '@/components/SiteLayout/page.ts';
 import { SITE_OWNER } from '@/config/site-owner.ts';
 import * as ufo from 'ufo';
+import type { OxContentFilePageRender } from '@ox-content/vite-plugin/custom-host';
 import About from './About.svelte';
-import type { PageRoutes } from '@/utils/ssg/route.ts';
+import { resolvePageContext } from '@/utils/ssg/context.ts';
 
 /** Profile endpoint shared by dev and SSG. */
-export const routes = (() => [
-	{ path: '/about/', render: ({ assets }) => createAboutPageFile(assets) },
-]) satisfies PageRoutes;
+export const render: OxContentFilePageRender = async (context) => {
+	const { assets } = await resolvePageContext(context);
+	return createAboutPageFile(assets);
+};
 
 const ABOUT_PATHNAME = '/about/';
 const ABOUT_TITLE = 'about';
