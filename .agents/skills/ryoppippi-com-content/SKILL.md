@@ -9,7 +9,7 @@ For discovering and updating external articles, podcasts, or YouTube appearances
 
 ## Blog posts
 
-- Blog posts live under `src/content/blog/<slug>/index.md`.
+- Blog posts live under `src/content/blog/<slug>/index.md` or `index.mdx`.
 - Read a nearby existing post for the supported Markdown extensions and frontmatter shape.
 - Tweet embeds are explicit: `<Tweet id="1234567890" />`. Keep the original URL in an HTML comment; a URL alone does not create an embed.
 - Treat Ox Content's fetched Tweet records and self-hosted media as generated artifacts. Do not hand-edit them; run `direnv exec . pnpm build` after changing an embed and commit the generated evidence it requires.
@@ -27,7 +27,6 @@ For discovering and updating external articles, podcasts, or YouTube appearances
 - Page/layout components use scoped `<style>` blocks. Post-local islands may use scoped styles and `<svelte:head>`; the upstream HTML-host renderer returns their head contributions. The current GTV chart retains ordinary CSS imports. Page/layout CSS uses upstream SSR stylesheet discovery in development and production, including path mappings inherited through tsconfig `extends`. Do not restore injected CSS or manual article CSS build inputs. Format with `pnpm format` (Oxfmt through Vite+); do not add a separate Prettier configuration.
 - Use the import binding as the component tag, such as `<Chart />`. Props use Ox Content syntax: quoted strings, JSON in braces, or bare boolean attributes.
 - Resolved imports are removed from rendered Markdown; missing imports and unknown tags remain visible, so fix the path instead of hiding the error.
-- When the accepted syntax, path resolution, or SSR boundary is unclear, inspect the current blog rendering implementation and its tests instead of relying on fixed internal paths.
 - Run `direnv exec . pnpm new` to create a post; content rendering is part of the root Vite build.
 
 ## Portfolio data

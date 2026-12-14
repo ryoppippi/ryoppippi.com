@@ -5,7 +5,7 @@ description: Guides test selection and browser verification for ryoppippi.com. U
 
 ## Choose the smallest useful check
 
-- Read `vite.config.ts`, `package.json`, `flake.nix` and `.github/workflows/ci.yaml` before changing the test setup.
+- The test setup spans `vite.config.ts`, `package.json`, `flake.nix` and `.github/workflows/ci.yaml`.
 - Run checks in the project environment: `direnv exec . pnpm check`, `direnv exec . pnpm test`, and `direnv exec . pnpm build` as appropriate.
 - Keep site-owned behaviour covered. Do not duplicate Ox Content tests or test a pass-through wrapper; remove redundant coverage when adopting upstream functionality.
 - Use in-source `test` / `test.each` for non-browser behaviour, without redundant `describe` wrappers. Keep test bodies free of conditional branches and try/catch. Prefer real fixtures or MSW over fetch spies.
