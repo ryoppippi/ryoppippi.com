@@ -22,6 +22,7 @@ export default defineConfig(({ mode }) => {
 		plugins: [
 			svelte({
 				configFile: false,
+				compilerOptions: { discloseVersion: false },
 			}),
 			createHtmlHostIslandRegistry({
 				oxContent: OX_CONTENT_BUILD_OPTIONS,
@@ -73,7 +74,7 @@ export default defineConfig(({ mode }) => {
 			outDir: 'dist',
 			emptyOutDir: true,
 			minify: true,
-			rollupOptions: { input: 'index.html' },
+			rolldownOptions: { input: 'index.html' },
 		},
 		run: {
 			tasks: {
