@@ -5,6 +5,7 @@
 	"type": "module",
 	"scripts": {
 		"build": "vp run site-build",
+		"build:report": "ROLLDOWN_REPORT=1 vp run --no-cache site-build",
 		"check": "vp run static-check",
 		"check:svelte": "vp run svelte-check",
 		"deploy": "pnpm run build && cf deploy dist",

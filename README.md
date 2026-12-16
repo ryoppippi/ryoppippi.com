@@ -21,6 +21,12 @@ pnpm test
 pnpm build
 ```
 
+Run `pnpm build:report` to bypass the build cache and generate a local Rolldown
+DevTools report. Start with `node_modules/.rolldown/report/dist/entry.md` for
+timings, chunk sizes and links to the dependency graphs. Run the command again
+after a change to compare it with the previous report. Ordinary builds leave
+the report history untouched.
+
 For test ownership, browser verification and adding browser regression tests, see
 the [project testing skill](.agents/skills/ryoppippi-com-testing/SKILL.md).
 

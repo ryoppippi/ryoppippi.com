@@ -74,7 +74,10 @@ export default defineConfig(({ mode }) => {
 			outDir: 'dist',
 			emptyOutDir: true,
 			minify: true,
-			rolldownOptions: { input: 'index.html' },
+			rolldownOptions: {
+				input: 'index.html',
+				devtools: process.env.ROLLDOWN_REPORT === '1' ? { mode: 'report' } : undefined,
+			},
 		},
 		run: {
 			tasks: {
@@ -95,7 +98,7 @@ export default defineConfig(({ mode }) => {
 					command: 'PUBLIC_ORIGIN="${PUBLIC_ORIGIN:-https://ryoppippi.com}" vp build',
 					dependsOn: ['git-history'],
 					cache: {
-						env: ['PUBLIC_ORIGIN', 'CI'],
+						env: ['PUBLIC_ORIGIN', 'CI', 'ROLLDOWN_REPORT'],
 						input: [
 							'package.json',
 							'pnpm-lock.yaml',
