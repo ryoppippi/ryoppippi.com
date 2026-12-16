@@ -43,10 +43,11 @@
 				</p>
 				<p class="description">
 					<strong class="name">
-						<ruby
-							>{SITE_OWNER.handle.slice(1)}<rp>(</rp><rt lang="ja">{SITE_OWNER.handleReading}</rt
-							><rp>)</rp></ruby
-						>
+						<ruby>
+							{SITE_OWNER.handle.slice(1)}<rp>(</rp><rt lang="ja">
+								{SITE_OWNER.handleReading}
+							</rt><rp>)</rp>
+						</ruby>
 					</strong>
 					<span class="alias">
 						({SITE_OWNER.name} / <span lang="ja">{SITE_OWNER.japaneseName}</span>)

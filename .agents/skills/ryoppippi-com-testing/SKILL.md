@@ -1,12 +1,13 @@
 ---
 name: ryoppippi-com-testing
-description: Guides test selection and browser verification for ryoppippi.com. Use when changing tests, verifying UI behaviour, or introducing browser regression coverage.
+description: Guides test selection and browser verification for ryoppippi.com. Use when comparing production bundles, changing tests, verifying UI behaviour, or introducing browser regression coverage.
 ---
 
 ## Choose the smallest useful check
 
 - The test setup spans `vite.config.ts`, `package.json`, `flake.nix` and `.github/workflows/ci.yaml`.
 - Run checks in the project environment: `direnv exec . pnpm check`, `direnv exec . pnpm test`, and `direnv exec . pnpm build` as appropriate.
+- For bundle changes, compare `pnpm build:report` results in `node_modules/.rolldown/report/dist/entry.md`. For `inlineChunks`, follow [Rolldown’s official prompt](https://rolldown.rs/prompts/inline-chunks) and compare requests and gzipped bytes separately for pages with and without islands.
 - Keep site-owned behaviour covered. Do not duplicate Ox Content tests or test a pass-through wrapper; remove redundant coverage when adopting upstream functionality.
 - Use in-source `test` / `test.each` for non-browser behaviour, without redundant `describe` wrappers. Keep test bodies free of conditional branches and try/catch. Prefer real fixtures or MSW over fetch spies.
 
