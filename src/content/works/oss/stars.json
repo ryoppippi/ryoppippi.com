@@ -1,15 +1,20 @@
 {
-  "updatedAt": "2026-12-16T00:05:42Z",
+  "updatedAt": "2026-12-26T01:20:34Z",
   "projects": [
+    {
+      "repo": "ccusage/ccusage",
+      "stars": 20047,
+      "primaryLanguage": "Rust"
+    },
+    {
+      "repo": "dupinapp/dupin",
+      "stars": 53,
+      "primaryLanguage": "Rust"
+    },
     {
       "repo": "ryoppippi/bad-apple",
       "stars": 24,
       "primaryLanguage": "TypeScript"
-    },
-    {
-      "repo": "ryoppippi/ccusage",
-      "stars": 19906,
-      "primaryLanguage": "Rust"
     },
     {
       "repo": "ryoppippi/curxy",
@@ -18,7 +23,7 @@
     },
     {
       "repo": "ryoppippi/dotfiles",
-      "stars": 278,
+      "stars": 279,
       "primaryLanguage": "Nix"
     },
     {
@@ -40,11 +45,6 @@
       "repo": "ryoppippi/limo",
       "stars": 7,
       "primaryLanguage": "TypeScript"
-    },
-    {
-      "repo": "ryoppippi/nix-secure-enclave-key",
-      "stars": 21,
-      "primaryLanguage": "Swift"
     },
     {
       "repo": "ryoppippi/nvim-in-the-loop",
@@ -118,8 +118,28 @@
     },
     {
       "repo": "ryoppippi/zigcv",
-      "stars": 162,
+      "stars": 163,
       "primaryLanguage": "Zig"
+    },
+    {
+      "repo": "x-ryoppippi/hestia",
+      "stars": 0,
+      "primaryLanguage": "Rust"
+    },
+    {
+      "repo": "x-ryoppippi/nicol",
+      "stars": 0,
+      "primaryLanguage": "Nushell"
+    },
+    {
+      "repo": "x-ryoppippi/patchbay",
+      "stars": 7,
+      "primaryLanguage": "Rust"
+    },
+    {
+      "repo": "x-ryoppippi/secure-enclave-key",
+      "stars": 22,
+      "primaryLanguage": "Swift"
     }
   ]
 }

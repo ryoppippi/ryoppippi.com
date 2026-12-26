@@ -1,11 +1,52 @@
 [
 	{
 		"name": "ccusage",
-		"link": "https://github.com/ryoppippi/ccusage",
+		"kind": "featured",
+		"link": "https://github.com/ccusage/ccusage",
 		"icon": "icon-[ph--chart-line-light]",
 		"tags": ["AI", "CLI"],
 		"useGitHubPrimaryLanguage": true,
-		"description": "Analyze coding-agent token usage and costs from local data."
+		"description": "Track coding agents’ token usage and costs from local logs."
+	},
+	{
+		"name": "dupin",
+		"kind": "featured",
+		"link": "https://github.com/dupinapp/dupin",
+		"icon": "icon-[ph--magnifying-glass-light]",
+		"tags": ["macOS", "Rust"],
+		"description": "Launch apps and search files from the keyboard on macOS."
+	},
+	{
+		"name": "patchbay",
+		"kind": "featured",
+		"link": "https://github.com/x-ryoppippi/patchbay",
+		"icon": "icon-[ph--sliders-horizontal-light]",
+		"tags": ["macOS", "Rust"],
+		"description": "Switch microphones and speakers and adjust displays from the menu bar."
+	},
+	{
+		"name": "nicol",
+		"kind": "featured",
+		"link": "https://github.com/x-ryoppippi/nicol",
+		"icon": "icon-[ph--browser-light]",
+		"tags": ["macOS", "Rust", "AppKit"],
+		"description": "Choose which browser opens each link with URL routing rules or a picker."
+	},
+	{
+		"name": "secure-enclave-key",
+		"kind": "featured",
+		"link": "https://github.com/x-ryoppippi/secure-enclave-key",
+		"icon": "icon-[ph--key-light]",
+		"tags": ["macOS", "Swift", "Nix"],
+		"description": "Authenticate over SSH and sign Git commits with the Mac’s Secure Enclave."
+	},
+	{
+		"name": "hestia",
+		"kind": "featured",
+		"link": "https://github.com/x-ryoppippi/hestia",
+		"icon": "icon-[simple-icons--nixos]",
+		"tags": ["Nix", "GitHub Actions", "Rust"],
+		"description": "Run Nix checks in parallel on GitHub Actions and cache the build outputs."
 	},
 	{
 		"name": "tgrab",
@@ -24,12 +65,6 @@
 		"icon": "icon-[solar--cursor-square-broken]",
 		"tags": ["AI", "Cloudflare"],
 		"description": "Simple proxy worker for using ollama in cursor"
-	},
-	{
-		"name": "nix-secure-enclave-key",
-		"icon": "icon-[ph--key-light]",
-		"tags": ["Nix", "macOS", "Security"],
-		"description": "Nix-packaged Secure Enclave-backed SSH authentication and Git SSH signing for macOS."
 	},
 	{
 		"name": "nixpkgs",

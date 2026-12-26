@@ -4,7 +4,6 @@
 	import WorksNav from '@/components/WorksNav/index.svelte';
 
 	import WorksSection from '@/components/WorksSection/index.svelte';
-	import WorksList from '@/components/WorksSection/WorksList.svelte';
 
 	import type { OssProject, OssProjectKind } from './data.ts';
 
@@ -13,7 +12,8 @@
 	};
 
 	const projectGroups = [
-		{ kind: 'project', title: 'My Projects' },
+		{ kind: 'featured', title: 'Featured Projects' },
+		{ kind: 'project', title: 'More Projects' },
 		{ kind: 'contribution', title: 'Upstream Contributions' },
 	] as const satisfies ReadonlyArray<{ kind: OssProjectKind; title: string }>;
 
@@ -61,12 +61,12 @@
 	<p class="ossUpdatedNote">GitHub star counts for my repositories are refreshed daily.</p>
 </div>
 <div class="ossGroups">
-	{#each projectGroups as group}
+	{#each projectGroups as group (group.kind)}
 		{const groupProjects = $derived(projects.filter((project) => project.kind === group.kind))}
 		{#if groupProjects.length > 0}
 			<WorksSection title={group.title}>
-				<div class="ossProjectGrid">
-					{#each groupProjects as project}
+				<div class={['ossProjectGrid', { featured: group.kind === 'featured' }]}>
+					{#each groupProjects as project (project.link)}
 						<a class="ossProject" href={project.link} rel="noopener noreferrer" target="_blank">
 							<div class="ossProjectIcon">
 								<span class={[project.icon, 'ossProjectIconGlyph']} aria-hidden="true"></span>
@@ -87,7 +87,7 @@
 								</div>
 								<p class="ossProjectDescription">{project.description ?? ''}</p>
 								<div class="ossProjectTags">
-									{#each project.tags as tag}
+									{#each project.tags as tag (tag)}
 										<span class="ossProjectTag">{tag}</span>
 									{/each}
 								</div>
@@ -278,6 +278,14 @@
 		:global(html:not(.js)) .ossProject:hover {
 			opacity: 0.8;
 		}
+	}
+
+	.ossProjectGrid.featured .ossProject {
+		opacity: 1;
+	}
+
+	.featured .ossProjectName {
+		font-weight: 600;
 	}
 
 	@media (min-width: 48rem) {

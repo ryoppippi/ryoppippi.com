@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
-export type OssProjectKind = 'project' | 'contribution';
+export type OssProjectKind = 'featured' | 'project' | 'contribution';
 
 export type OssProject = {
 	name: string;
