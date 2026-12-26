@@ -39,11 +39,6 @@ catalog:
 
 minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
-  - 'vite-plus@1.11.0'
-  - '@voidzero-dev/vite-plus-core@8.4.4000'
-  - '@voidzero-dev/vite-plus-*@1.11.0'
-  - 'tsrs@7.1.0-rc.5'
-  - '@tsrs/*@7.1.0-rc.5'
   - '@ox-content/*'
 
 overrides:
