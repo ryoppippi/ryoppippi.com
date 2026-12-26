@@ -65,7 +65,7 @@
 		{const groupProjects = $derived(projects.filter((project) => project.kind === group.kind))}
 		{#if groupProjects.length > 0}
 			<WorksSection title={group.title}>
-				<div class={['ossProjectGrid', { featured: group.kind === 'featured' }]}>
+				<div class="ossProjectGrid">
 					{#each groupProjects as project (project.link)}
 						<a class="ossProject" href={project.link} rel="noopener noreferrer" target="_blank">
 							<div class="ossProjectIcon">
@@ -278,28 +278,6 @@
 		:global(html:not(.js)) .ossProject:hover {
 			opacity: 0.8;
 		}
-	}
-
-	.ossProjectGrid.featured .ossProject,
-	.ossProjectGrid.featured .ossProject:hover,
-	:global(html.dark) .ossProjectGrid.featured .ossProject,
-	:global(html.dark) .ossProjectGrid.featured .ossProject:hover {
-		opacity: 1;
-	}
-
-	@media (prefers-color-scheme: dark) {
-		:global(html:not(.js)) .ossProjectGrid.featured .ossProject,
-		:global(html:not(.js)) .ossProjectGrid.featured .ossProject:hover {
-			opacity: 1;
-		}
-	}
-
-	.ossProjectGrid.featured .ossProjectIconGlyph {
-		opacity: 0.75;
-	}
-
-	.ossProjectGrid.featured .ossProjectName {
-		font-weight: 600;
 	}
 
 	@media (min-width: 48rem) {
