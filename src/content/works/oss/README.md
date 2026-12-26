@@ -7,8 +7,11 @@ putting a project in only one category.
 
 Set `kind: "featured"` for the small selection of projects visitors should see
 first. Other entries default to `kind: "project"` and appear under More Projects.
-Use `kind: "contribution"` for work contributed to an external upstream repository.
-Each section preserves the order in `list.json`.
+Use `kind: "neovim"` for Vim/Neovim plugins and `kind: "contribution"` for work
+contributed to an external upstream repository. Featured Projects and Upstream
+Contributions preserve the order in `list.json`; More Projects and Neovim Plugins
+are sorted automatically by GitHub stars descending (with `list.json` order
+breaking ties).
 
 ## Selection criteria
 

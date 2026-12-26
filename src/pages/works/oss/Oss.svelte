@@ -5,7 +5,7 @@
 
 	import WorksSection from '@/components/WorksSection/index.svelte';
 
-	import type { OssProject, OssProjectKind } from './data.ts';
+	import { groupOssProjects, type OssProject, type OssProjectKind } from './data.ts';
 
 	type OssProps = {
 		projects: OssProject[];
@@ -14,6 +14,7 @@
 	const projectGroups = [
 		{ kind: 'featured', title: 'Featured Projects' },
 		{ kind: 'project', title: 'More Projects' },
+		{ kind: 'neovim', title: 'Neovim Plugins' },
 		{ kind: 'contribution', title: 'Upstream Contributions' },
 	] as const satisfies ReadonlyArray<{ kind: OssProjectKind; title: string }>;
 
@@ -62,7 +63,7 @@
 </div>
 <div class="ossGroups">
 	{#each projectGroups as group (group.kind)}
-		{const groupProjects = $derived(projects.filter((project) => project.kind === group.kind))}
+		{const groupProjects = $derived(groupOssProjects(projects, group.kind))}
 		{#if groupProjects.length > 0}
 			<WorksSection title={group.title}>
 				<div class="ossProjectGrid">

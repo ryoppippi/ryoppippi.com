@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
-export type OssProjectKind = 'featured' | 'project' | 'contribution';
+export type OssProjectKind = 'featured' | 'project' | 'neovim' | 'contribution';
 
 export type OssProject = {
 	name: string;
@@ -37,6 +37,16 @@ function githubRepository(link: string): string | null {
 	} catch {
 		return null;
 	}
+}
+
+export function groupOssProjects(
+	projects: readonly OssProject[],
+	kind: OssProjectKind,
+): OssProject[] {
+	const group = projects.filter((project) => project.kind === kind);
+	return kind === 'project' || kind === 'neovim'
+		? group.toSorted((a, b) => (b.stars ?? -1) - (a.stars ?? -1))
+		: group;
 }
 
 export async function loadOssProjects(root: string): Promise<OssProject[]> {
@@ -143,6 +153,130 @@ if (import.meta.vitest != null) {
 
 		expect(await loadOssProjects(fixture.getPath('.'))).toMatchObject([
 			{ description: 'External project' },
+		]);
+	});
+
+	test('sorts regular projects by GitHub stars descending while preserving curated order for featured and contributions', () => {
+		const projects: OssProject[] = [
+			{
+				name: 'featured-low',
+				link: 'https://github.com/example/featured-low',
+				slug: 'featured-low',
+				description: null,
+				icon: 'icon',
+				kind: 'featured',
+				tags: [],
+				stars: 5,
+			},
+			{
+				name: 'featured-high',
+				link: 'https://github.com/example/featured-high',
+				slug: 'featured-high',
+				description: null,
+				icon: 'icon',
+				kind: 'featured',
+				tags: [],
+				stars: 50,
+			},
+			{
+				name: 'more-low',
+				link: 'https://github.com/example/more-low',
+				slug: 'more-low',
+				description: null,
+				icon: 'icon',
+				kind: 'project',
+				tags: [],
+				stars: 2,
+			},
+			{
+				name: 'more-none',
+				link: 'https://github.com/example/more-none',
+				slug: 'more-none',
+				description: null,
+				icon: 'icon',
+				kind: 'project',
+				tags: [],
+				stars: null,
+			},
+			{
+				name: 'more-high',
+				link: 'https://github.com/example/more-high',
+				slug: 'more-high',
+				description: null,
+				icon: 'icon',
+				kind: 'project',
+				tags: [],
+				stars: 100,
+			},
+			{
+				name: 'more-tie-a',
+				link: 'https://github.com/example/more-tie-a',
+				slug: 'more-tie-a',
+				description: null,
+				icon: 'icon',
+				kind: 'project',
+				tags: [],
+				stars: 2,
+			},
+			{
+				name: 'neovim-low',
+				link: 'https://github.com/example/neovim-low',
+				slug: 'neovim-low',
+				description: null,
+				icon: 'icon',
+				kind: 'neovim',
+				tags: [],
+				stars: 11,
+			},
+			{
+				name: 'neovim-high',
+				link: 'https://github.com/example/neovim-high',
+				slug: 'neovim-high',
+				description: null,
+				icon: 'icon',
+				kind: 'neovim',
+				tags: [],
+				stars: 28,
+			},
+			{
+				name: 'upstream-first',
+				link: 'https://github.com/upstream/first',
+				slug: 'upstream-first',
+				description: null,
+				icon: 'icon',
+				kind: 'contribution',
+				tags: [],
+				stars: null,
+			},
+			{
+				name: 'upstream-second',
+				link: 'https://github.com/upstream/second',
+				slug: 'upstream-second',
+				description: null,
+				icon: 'icon',
+				kind: 'contribution',
+				tags: [],
+				stars: null,
+			},
+		];
+
+		expect(groupOssProjects(projects, 'featured').map((p) => p.name)).toEqual([
+			'featured-low',
+			'featured-high',
+		]);
+		expect(groupOssProjects(projects, 'project').map((p) => p.name)).toEqual([
+			'more-high',
+			'more-low',
+			'more-tie-a',
+			'more-none',
+		]);
+		expect(groupOssProjects(projects, 'neovim').map((p) => p.name)).toEqual([
+			'neovim-high',
+			'neovim-low',
+		]);
+		expect(groupOssProjects(projects, 'contribution').map((p) => p.name)).toEqual([
+			'upstream-first',
+			'upstream-second',
 		]);
 	});
 }
