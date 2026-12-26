@@ -14,23 +14,21 @@
 		"link": "https://github.com/dupinapp/dupin",
 		"icon": "icon-[ph--magnifying-glass-light]",
 		"tags": ["macOS", "Rust"],
-		"description": "Launch apps and search files from the keyboard on macOS."
+		"description": "Launch apps, search files, and run commands from the keyboard on macOS."
 	},
 	{
-		"name": "patchbay",
+		"name": "sitemcp",
 		"kind": "featured",
-		"link": "https://github.com/x-ryoppippi/patchbay",
-		"icon": "icon-[ph--sliders-horizontal-light]",
-		"tags": ["macOS", "Rust"],
-		"description": "Switch microphones and speakers and adjust displays from the menu bar."
+		"icon": "icon-[solar--cloud-download-line-duotone]",
+		"tags": ["AI", "MCP", "TypeScript"],
+		"description": "Fetch an entire site and use it as an MCP Server"
 	},
 	{
-		"name": "nicol",
+		"name": "dotfiles",
 		"kind": "featured",
-		"link": "https://github.com/x-ryoppippi/nicol",
-		"icon": "icon-[ph--browser-light]",
-		"tags": ["macOS", "Rust", "AppKit"],
-		"description": "Choose which browser opens each link with URL routing rules or a picker."
+		"icon": "icon-[ph--folder-simple]",
+		"tags": ["Nix", "Shell", "macOS"],
+		"description": "ryoppippi's dotfiles"
 	},
 	{
 		"name": "secure-enclave-key",
@@ -41,12 +39,18 @@
 		"description": "Authenticate over SSH and sign Git commits with the Mac’s Secure Enclave."
 	},
 	{
-		"name": "hestia",
+		"name": "patchbay",
 		"kind": "featured",
-		"link": "https://github.com/x-ryoppippi/hestia",
-		"icon": "icon-[simple-icons--nixos]",
-		"tags": ["Nix", "GitHub Actions", "Rust"],
-		"description": "Run Nix checks in parallel on GitHub Actions and cache the build outputs."
+		"link": "https://github.com/x-ryoppippi/patchbay",
+		"icon": "icon-[ph--sliders-horizontal-light]",
+		"tags": ["macOS", "Rust"],
+		"description": "Switch microphones and speakers and adjust displays from the menu bar."
+	},
+	{
+		"name": "curxy",
+		"icon": "icon-[solar--cursor-square-broken]",
+		"tags": ["AI", "Cloudflare"],
+		"description": "Simple proxy worker for using ollama in cursor"
 	},
 	{
 		"name": "tgrab",
@@ -55,16 +59,32 @@
 		"description": "Fetch text from browser-gated services such as YouTube, Twitter/X, and Bluesky."
 	},
 	{
-		"name": "sitemcp",
-		"icon": "icon-[solar--cloud-download-line-duotone]",
-		"tags": ["AI", "MCP", "TypeScript"],
-		"description": "Fetch an entire site and use it as an MCP Server"
+		"name": "nicol",
+		"link": "https://github.com/x-ryoppippi/nicol",
+		"icon": "icon-[ph--browser-light]",
+		"tags": ["macOS", "Rust", "AppKit"],
+		"description": "Choose which browser or app opens each link on macOS with rules or a picker."
 	},
 	{
-		"name": "curxy",
-		"icon": "icon-[solar--cursor-square-broken]",
-		"tags": ["AI", "Cloudflare"],
-		"description": "Simple proxy worker for using ollama in cursor"
+		"name": "nishiki",
+		"link": "https://github.com/x-ryoppippi/nishiki",
+		"icon": "icon-[ph--swatches-light]",
+		"tags": ["React", "CSS", "TypeScript"],
+		"description": "Atomic CSS-in-JS for React 19 with an optional oxc-powered compile step."
+	},
+	{
+		"name": "repo-hooks.nix",
+		"link": "https://github.com/x-ryoppippi/repo-hooks.nix",
+		"icon": "icon-[ph--git-branch-light]",
+		"tags": ["Nix", "Git"],
+		"description": "Declare a repository’s Git hooks in Nix, run by hk across linked worktrees."
+	},
+	{
+		"name": "setup-nix",
+		"link": "https://github.com/x-ryoppippi/setup-nix",
+		"icon": "icon-[simple-icons--nixos]",
+		"tags": ["Nix", "GitHub Actions"],
+		"description": "Install Nix on GitHub Actions with automatic Blacksmith or Hestia caching."
 	},
 	{
 		"name": "nixpkgs",
@@ -175,12 +195,6 @@
 		"description": "Web Push library for any JavaScript runtime."
 	},
 	{
-		"name": "nyancat.zig",
-		"icon": "icon-[solar--cat-broken]",
-		"tags": ["Zig", "Fun"],
-		"description": "Nyancat in Zig"
-	},
-	{
 		"name": "zigcv",
 		"link": "https://github.com/ryoppippi/zigcv",
 		"icon": "icon-[file-icons--opencv]",
@@ -188,16 +202,16 @@
 		"description": "zig bindings for OpenCV4"
 	},
 	{
+		"name": "nyancat.zig",
+		"icon": "icon-[solar--cat-broken]",
+		"tags": ["Zig", "Fun"],
+		"description": "Nyancat in Zig"
+	},
+	{
 		"name": "gh-nippou",
 		"icon": "icon-[material-symbols--edit-document-outline]",
 		"tags": ["GitHub", "CLI"],
 		"description": "GitHub CLI extension for generating daily reports from GitHub activity."
-	},
-	{
-		"name": "dotfiles",
-		"icon": "icon-[ph--folder-simple]",
-		"tags": ["Nix", "Shell", "macOS"],
-		"description": "ryoppippi's dotfiles"
 	},
 	{
 		"name": "fish-na",

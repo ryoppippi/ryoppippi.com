@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:20:34Z",
+  "updatedAt": "2026-12-26T01:38:56Z",
   "projects": [
     {
       "repo": "ccusage/ccusage",
@@ -122,14 +122,14 @@
       "primaryLanguage": "Zig"
     },
     {
-      "repo": "x-ryoppippi/hestia",
-      "stars": 0,
-      "primaryLanguage": "Rust"
-    },
-    {
       "repo": "x-ryoppippi/nicol",
       "stars": 0,
       "primaryLanguage": "Nushell"
+    },
+    {
+      "repo": "x-ryoppippi/nishiki",
+      "stars": 2,
+      "primaryLanguage": "TypeScript"
     },
     {
       "repo": "x-ryoppippi/patchbay",
@@ -137,9 +137,19 @@
       "primaryLanguage": "Rust"
     },
     {
+      "repo": "x-ryoppippi/repo-hooks.nix",
+      "stars": 5,
+      "primaryLanguage": "Nix"
+    },
+    {
       "repo": "x-ryoppippi/secure-enclave-key",
       "stars": 22,
       "primaryLanguage": "Swift"
+    },
+    {
+      "repo": "x-ryoppippi/setup-nix",
+      "stars": 1,
+      "primaryLanguage": "JavaScript"
     }
   ]
 }
