@@ -280,83 +280,26 @@
 		}
 	}
 
-	.ossProjectGrid.featured {
-		gap: 1.25rem;
-	}
-
-	.ossProjectGrid.featured .ossProject {
-		grid-template-columns: auto minmax(0, 1fr);
-		gap: 1rem;
-		border: 1px solid #8884;
-		border-radius: 0.75rem;
-		padding: 1.25rem;
-		background: linear-gradient(135deg, rgb(136 136 136 / 7%), transparent 60%);
-		opacity: 1;
-		transition:
-			border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
-			background 0.3s cubic-bezier(0.4, 0, 0.2, 1),
-			transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
-			box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-	}
-
-	.ossProjectGrid.featured .ossProject:hover {
-		opacity: 1;
-		border-color: color-mix(in srgb, var(--color-accent-100) 45%, #8884);
-		background: linear-gradient(
-			135deg,
-			rgb(255 107 107 / 6%),
-			rgb(136 136 136 / 6%) 60%,
-			transparent
-		);
-		transform: translateY(-2px);
-		box-shadow: 0 12px 24px -10px rgb(0 0 0 / 16%);
-	}
-
-	:global(html.dark) .ossProjectGrid.featured .ossProject {
-		opacity: 1;
-	}
-
+	.ossProjectGrid.featured .ossProject,
+	.ossProjectGrid.featured .ossProject:hover,
+	:global(html.dark) .ossProjectGrid.featured .ossProject,
 	:global(html.dark) .ossProjectGrid.featured .ossProject:hover {
 		opacity: 1;
-		box-shadow: 0 12px 28px -8px rgb(0 0 0 / 45%);
 	}
 
 	@media (prefers-color-scheme: dark) {
-		:global(html:not(.js)) .ossProjectGrid.featured .ossProject {
-			opacity: 1;
-		}
-
+		:global(html:not(.js)) .ossProjectGrid.featured .ossProject,
 		:global(html:not(.js)) .ossProjectGrid.featured .ossProject:hover {
 			opacity: 1;
-			box-shadow: 0 12px 28px -8px rgb(0 0 0 / 45%);
 		}
-	}
-
-	.ossProjectGrid.featured .ossProjectIcon {
-		align-self: start;
-		width: 2.25rem;
-		padding-top: 0.125rem;
 	}
 
 	.ossProjectGrid.featured .ossProjectIconGlyph {
-		opacity: 0.85;
-	}
-
-	.ossProjectGrid.featured .ossProjectBody {
-		grid-column: auto;
-		min-width: 0;
+		opacity: 0.75;
 	}
 
 	.ossProjectGrid.featured .ossProjectName {
 		font-weight: 600;
-	}
-
-	.ossProjectGrid.featured .ossProjectStars {
-		opacity: 0.9;
-	}
-
-	.ossProjectGrid.featured .ossProjectDescription {
-		opacity: 0.85;
 	}
 
 	@media (min-width: 48rem) {
