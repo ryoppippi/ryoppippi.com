@@ -61,10 +61,10 @@
 		"runtime": [
 			{
 				"name": "node",
-				"version": "^26.15.0",
+				"version": "^26.15.1",
 				"onFail": "download"
 			}
 		]
 	},
-	"packageManager": "pnpm@12.29.0"
+	"packageManager": "pnpm@12.30.1"
 }
