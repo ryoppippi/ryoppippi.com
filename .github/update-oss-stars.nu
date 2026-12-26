@@ -5,11 +5,6 @@
 
 const list_path = 'src/content/works/oss/list.json'
 const stars_path = 'src/content/works/oss/stars.json'
-const star_owner = 'ryoppippi'
-
-def is-owned-repository [repository: string]: nothing -> bool {
-    $repository | str starts-with $"($star_owner)/"
-}
 
 def github-repository [project: record]: nothing -> string {
     let link = (
@@ -19,7 +14,9 @@ def github-repository [project: record]: nothing -> string {
     )
     let matches = $link | parse --regex 'github\.com/(?<owner>[^/]+)/(?<repo>[^/?#]+)'
     if ($matches | is-empty) {
-        error make {msg: $"Cannot determine the GitHub repository for ($project.name): ($link)"}
+        error make {
+            msg: $"Cannot determine the GitHub repository for ($project.name): ($link)"
+        }
     }
     let repository = $matches.0.repo | str replace --regex '\.git$' ''
     $"($matches.0.owner)/($repository)"
@@ -48,7 +45,7 @@ def main []: nothing -> nothing {
     let projects = open $list_path
     let latest = (
         $projects
-        | where {|project| is-owned-repository (github-repository $project)}
+        | where {|project| $project.kind? != 'contribution'}
         | par-each {|project| fetch-project $project}
         | sort-by repo
     )

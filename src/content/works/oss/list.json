@@ -1,17 +1,70 @@
 [
 	{
 		"name": "ccusage",
-		"link": "https://github.com/ryoppippi/ccusage",
+		"kind": "featured",
+		"link": "https://github.com/ccusage/ccusage",
 		"icon": "icon-[ph--chart-line-light]",
 		"tags": ["AI", "CLI"],
 		"useGitHubPrimaryLanguage": true,
-		"description": "Analyze coding-agent token usage and costs from local data."
+		"description": "Track coding agents’ token usage and costs from local logs."
+	},
+	{
+		"name": "dupin",
+		"kind": "featured",
+		"link": "https://github.com/dupinapp/dupin",
+		"icon": "icon-[ph--magnifying-glass-light]",
+		"tags": ["macOS", "Rust"],
+		"description": "Launch apps, search files, and run commands from the keyboard on macOS."
+	},
+	{
+		"name": "secure-enclave-key",
+		"kind": "featured",
+		"link": "https://github.com/x-ryoppippi/secure-enclave-key",
+		"icon": "icon-[ph--key-light]",
+		"tags": ["macOS", "Swift", "Nix"],
+		"description": "Authenticate over SSH and sign Git commits with the Mac’s Secure Enclave."
+	},
+	{
+		"name": "patchbay",
+		"kind": "featured",
+		"link": "https://github.com/x-ryoppippi/patchbay",
+		"icon": "icon-[ph--sliders-horizontal-light]",
+		"tags": ["macOS", "Rust"],
+		"description": "Switch microphones and speakers and adjust displays from the menu bar."
 	},
 	{
 		"name": "tgrab",
 		"icon": "icon-[ph--globe-hemisphere-west-light]",
 		"tags": ["AI", "CLI", "Web"],
 		"description": "Fetch text from browser-gated services such as YouTube, Twitter/X, and Bluesky."
+	},
+	{
+		"name": "nicol",
+		"link": "https://github.com/x-ryoppippi/nicol",
+		"icon": "icon-[ph--browser-light]",
+		"tags": ["macOS", "Rust", "AppKit"],
+		"description": "Choose which browser or app opens each link on macOS with rules or a picker."
+	},
+	{
+		"name": "nishiki",
+		"link": "https://github.com/x-ryoppippi/nishiki",
+		"icon": "icon-[ph--swatches-light]",
+		"tags": ["React", "CSS", "TypeScript"],
+		"description": "Atomic CSS-in-JS for React 19 with an optional oxc-powered compile step."
+	},
+	{
+		"name": "repo-hooks.nix",
+		"link": "https://github.com/x-ryoppippi/repo-hooks.nix",
+		"icon": "icon-[ph--git-branch-light]",
+		"tags": ["Nix", "Git"],
+		"description": "Declare a repository’s Git hooks in Nix, run by hk across linked worktrees."
+	},
+	{
+		"name": "setup-nix",
+		"link": "https://github.com/x-ryoppippi/setup-nix",
+		"icon": "icon-[simple-icons--nixos]",
+		"tags": ["Nix", "GitHub Actions"],
+		"description": "Install Nix on GitHub Actions with automatic Blacksmith or Hestia caching."
 	},
 	{
 		"name": "sitemcp",
@@ -24,12 +77,6 @@
 		"icon": "icon-[solar--cursor-square-broken]",
 		"tags": ["AI", "Cloudflare"],
 		"description": "Simple proxy worker for using ollama in cursor"
-	},
-	{
-		"name": "nix-secure-enclave-key",
-		"icon": "icon-[ph--key-light]",
-		"tags": ["Nix", "macOS", "Security"],
-		"description": "Nix-packaged Secure Enclave-backed SSH authentication and Git SSH signing for macOS."
 	},
 	{
 		"name": "nixpkgs",
@@ -57,30 +104,35 @@
 	},
 	{
 		"name": "nvim-in-the-loop",
+		"kind": "neovim",
 		"icon": "icon-[simple-icons--neovim]",
 		"tags": ["Neovim", "AI"],
 		"description": "Human-in-the-loop Neovim plugin for capturing keystrokes and exploring AI-optimised keybindings."
 	},
 	{
 		"name": "nvim-pnpm-catalog-lens",
+		"kind": "neovim",
 		"icon": "icon-[simple-icons--pnpm]",
 		"tags": ["Neovim", "pnpm"],
 		"description": "Neovim plugin to show versions as diagnostics for pnpm catalog: field."
 	},
 	{
 		"name": "vim-svelte-inspector",
+		"kind": "neovim",
 		"icon": "icon-[material-symbols-light--frame-inspect-rounded]",
 		"tags": ["Vim", "Svelte"],
 		"description": "Use Svelte Inspector in Vim/Neovim! (Actually you can use this with React, Vue and so on..."
 	},
 	{
 		"name": "nvim-reset",
+		"kind": "neovim",
 		"icon": "icon-[system-uicons--reset-alt]",
 		"tags": ["Neovim"],
 		"description": "Neovim plugin to disable all default keymaps with a single command"
 	},
 	{
 		"name": "bad-apple",
+		"kind": "neovim",
 		"icon": "icon-[hugeicons--apple-01]",
 		"tags": ["Neovim", "Fun"],
 		"description": "Do you wanna watch \"Bad Apple!!\" on your vim/neovim?"
@@ -140,17 +192,17 @@
 		"description": "Web Push library for any JavaScript runtime."
 	},
 	{
-		"name": "nyancat.zig",
-		"icon": "icon-[solar--cat-broken]",
-		"tags": ["Zig", "Fun"],
-		"description": "Nyancat in Zig"
-	},
-	{
 		"name": "zigcv",
 		"link": "https://github.com/ryoppippi/zigcv",
 		"icon": "icon-[file-icons--opencv]",
 		"tags": ["Zig", "OpenCV"],
 		"description": "zig bindings for OpenCV4"
+	},
+	{
+		"name": "nyancat.zig",
+		"icon": "icon-[solar--cat-broken]",
+		"tags": ["Zig", "Fun"],
+		"description": "Nyancat in Zig"
 	},
 	{
 		"name": "gh-nippou",
