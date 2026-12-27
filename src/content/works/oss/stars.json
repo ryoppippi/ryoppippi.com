@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T01:38:56Z",
+  "updatedAt": "2026-12-27T00:05:17Z",
   "projects": [
     {
       "repo": "ccusage/ccusage",
-      "stars": 20047,
+      "stars": 20057,
       "primaryLanguage": "Rust"
     },
     {
@@ -134,7 +134,7 @@
     {
       "repo": "x-ryoppippi/patchbay",
       "stars": 7,
-      "primaryLanguage": "Rust"
+      "primaryLanguage": "Swift"
     },
     {
       "repo": "x-ryoppippi/repo-hooks.nix",
