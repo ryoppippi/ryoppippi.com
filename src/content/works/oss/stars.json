@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T00:05:17Z",
+  "updatedAt": "2026-12-28T00:05:43Z",
   "projects": [
     {
       "repo": "ccusage/ccusage",
-      "stars": 20057,
+      "stars": 20067,
       "primaryLanguage": "Rust"
     },
     {
@@ -18,7 +18,7 @@
     },
     {
       "repo": "ryoppippi/curxy",
-      "stars": 416,
+      "stars": 415,
       "primaryLanguage": "TypeScript"
     },
     {
