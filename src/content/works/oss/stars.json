@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T00:05:43Z",
+  "updatedAt": "2026-12-29T00:04:37Z",
   "projects": [
     {
       "repo": "ccusage/ccusage",
-      "stars": 20067,
+      "stars": 20081,
       "primaryLanguage": "Rust"
     },
     {
       "repo": "dupinapp/dupin",
-      "stars": 53,
+      "stars": 54,
       "primaryLanguage": "Rust"
     },
     {
@@ -118,7 +118,7 @@
     },
     {
       "repo": "ryoppippi/zigcv",
-      "stars": 163,
+      "stars": 164,
       "primaryLanguage": "Zig"
     },
     {
