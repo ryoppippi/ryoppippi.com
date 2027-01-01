@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T00:04:44Z",
+  "updatedAt": "2027-01-01T00:05:40Z",
   "projects": [
     {
       "repo": "ccusage/ccusage",
-      "stars": 20109,
+      "stars": 20113,
       "primaryLanguage": "Rust"
     },
     {
