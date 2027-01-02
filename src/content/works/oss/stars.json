@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T00:05:40Z",
+  "updatedAt": "2027-01-02T00:04:09Z",
   "projects": [
     {
       "repo": "ccusage/ccusage",
-      "stars": 20113,
+      "stars": 20135,
       "primaryLanguage": "Rust"
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "repo": "ryoppippi/dotfiles",
-      "stars": 279,
+      "stars": 280,
       "primaryLanguage": "Nix"
     },
     {
