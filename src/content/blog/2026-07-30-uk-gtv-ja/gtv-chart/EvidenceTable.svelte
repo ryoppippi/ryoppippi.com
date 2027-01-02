@@ -39,7 +39,9 @@
 >
 	<span aria-hidden="true" class="table-scroll-hint">← scroll →</span>
 	<table>
-		<caption class="sr-only">{copy.caption}</caption>
+		<caption class="sr-only">
+			{copy.caption}
+		</caption>
 		<thead>
 			<tr>
 				<th scope="col">{copy.date}</th>
