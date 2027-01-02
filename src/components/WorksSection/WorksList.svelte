@@ -3,7 +3,9 @@
 	let { children }: { children: Snippet } = $props();
 </script>
 
-<ul>{@render children()}</ul>
+<ul>
+	{@render children()}
+</ul>
 
 <style>
 	ul {
